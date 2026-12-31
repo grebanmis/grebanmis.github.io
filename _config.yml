@@ -1,6 +1,26 @@
 # 站点级配置；改完 commit + push 后 Pages 自动重建
-title: grebanmis.github.io
-description: ""
+title: 学习笔记
+description: 记录学习与工作中比较成型的心得，按类别整理
+url: "https://grebanmis.github.io"
+baseurl: ""
 
-# 换外观：在此加一行 theme: 或 remote_theme:，不改动任何笔记
-# theme: jekyll-theme-minimal
+# 文档站主题（钉住版本，避免上游 main 分支变动导致构建失败）
+remote_theme: just-the-docs/just-the-docs@v0.12.0
+color_scheme: indigo
+permalink: pretty
+
+# 左侧导航、搜索、标题锚点、面包屑
+nav_enabled: true
+search_enabled: true
+heading_anchors: true
+
+# 右上角外链
+aux_links:
+  "GitHub 仓库":
+    - "https://github.com/grebanmis/grebanmis.github.io"
+aux_links_new_tab: true
+
+# 关闭页脚的编辑链接与时间戳（本仓库不需要）
+gh_edit_link: false
+last_edit_timestamp: false
+footer_content: ""
