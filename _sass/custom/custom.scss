@@ -1,0 +1,19 @@
+// 覆盖 Just the Docs 默认布局。
+// 主题默认：.main { max-width: 50rem; margin: auto } —— 内容在侧栏右侧限宽 800px 并居中。
+// 这里改为：侧栏固定 16.5rem，内容从左起、左对齐铺开（上限 72rem ≈ 1152px）。
+// 只影响外观，不动任何笔记内容；删除本文件即可回退。
+
+@media (min-width: 66.5rem) {
+  .side-bar {
+    width: 16.5rem;
+  }
+
+  .side-bar + .main {
+    margin-left: 16.5rem;
+  }
+
+  .main {
+    max-width: 72rem;
+    margin-right: auto;
+  }
+}
