@@ -1,0 +1,6 @@
+# 站点级配置；改完 commit + push 后 Pages 自动重建
+title: grebanmis.github.io
+description: ""
+
+# 换外观：在此加一行 theme: 或 remote_theme:，不改动任何笔记
+# theme: jekyll-theme-minimal
